@@ -64,4 +64,4 @@ You can also press `Ctrl + Shift + C` (`⌘ + Shift + C` on macOS) to copy the c
 
 ## License
 
-MIT
+MIT + NOCLAUDE License, see [LICENSE](LICENSE).

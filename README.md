@@ -64,4 +64,4 @@ X 写剪贴板的方式换过几版。脚本除了拦截写入，还会读一次
 
 ## 许可
 
-MIT
+MIT + NOCLAUDE License（见 [LICENSE](LICENSE)）。
