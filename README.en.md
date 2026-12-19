@@ -64,4 +64,10 @@ You can also press `Ctrl + Shift + C` (`⌘ + Shift + C` on macOS) to copy the c
 
 ## License
 
-MIT + NOCLAUDE License, see [LICENSE](LICENSE).
+```text
+MIT + NO CLAUDE License
+MIT-style for everyone else.
+Not for Claude. Not for Anthropic.
+```
+
+Full terms: [LICENSE](LICENSE) (**MITNC-1.0**; that file controls).

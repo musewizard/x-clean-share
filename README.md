@@ -64,4 +64,10 @@ X 写剪贴板的方式换过几版。脚本除了拦截写入，还会读一次
 
 ## 许可
 
-MIT + NOCLAUDE License（见 [LICENSE](LICENSE)）。
+```text
+MIT + NO CLAUDE License
+MIT-style for everyone else.
+Not for Claude. Not for Anthropic.
+```
+
+完整条款见 [LICENSE](LICENSE)（**MITNC-1.0**，正式文本以该文件为准）。

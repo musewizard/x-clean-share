@@ -6,7 +6,7 @@
 // @description  在 X（Twitter）点「分享 → 复制链接」时去掉 ?a=...&s=20 之类的追踪参数，只复制干净的推文地址。
 // @description:en  Strip tracking parameters (?a=..., &s=20) from X/Twitter share links.
 // @author       musewizard
-// @license      MIT + NOCLAUDE License
+// @license      MIT + NO CLAUDE License (MITNC-1.0)
 // @homepageURL  https://github.com/musewizard/x-clean-share
 // @supportURL   https://github.com/musewizard/x-clean-share/issues
 // @match        https://x.com/*
